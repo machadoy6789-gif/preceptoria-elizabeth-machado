@@ -1,2 +1,2 @@
 # preceptoria-elizabeth-machado
-examen de preceptoria
+examen de preceptoria.
