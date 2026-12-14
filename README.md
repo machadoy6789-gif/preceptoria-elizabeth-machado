@@ -1,2 +1,2 @@
-# piloto-preceptoria-elizabeth-machado
+# preceptoria-elizabeth-machado
 examen de preceptoria
